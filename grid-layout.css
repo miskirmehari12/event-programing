@@ -1,0 +1,45 @@
+.page-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr 180px;
+  grid-template-rows: 70px 350px 60px;
+  grid-template-areas:
+    "header header header"
+    "nav main sidebar"
+    "footer footer footer";
+  gap: 8px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  grid-area: header;
+  background-color: aqua;
+  padding: 15px;
+}
+
+.nav {
+  grid-area: nav;
+  background-color: blueviolet;
+  color: white;
+  padding: 15px;
+}
+
+.main {
+  grid-area: main;
+  background-color: burlywood;
+  padding: 15px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: cadetblue;
+  color: white;
+  padding: 15px;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: chocolate;
+  color: white;
+  padding: 15px;
+}

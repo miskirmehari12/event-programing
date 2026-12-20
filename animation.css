@@ -1,0 +1,22 @@
+.moving-box {
+  width: 140px;
+  height: 70px;
+  background-color: blue;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  margin-top: 40px;
+  animation: move 3s linear infinite alternate;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(20px);
+  }
+  to {
+    transform: translateX(300px);
+  }
+}
